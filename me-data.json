@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-03T07:25:49.919046+00:00",
+  "updated": "2026-12-04T07:56:58.665658+00:00",
   "music": null,
   "books": null,
   "films": [
+    {
+      "title": "It's Never Over, Jeff Buckley",
+      "year": "2025",
+      "rating": 3.5,
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/4/0/4/3/1284043-its-never-over-jeff-buckley-0-600-0-900-crop.jpg?v=f64fd1bf32",
+      "url": "https://letterboxd.com/film/its-never-over-jeff-buckley/"
+    },
     {
       "title": "A Woman Under the Influence",
       "year": "1974",
@@ -23,13 +30,6 @@
       "rating": 4.0,
       "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c",
       "url": "https://letterboxd.com/film/wild-horse-nine/"
-    },
-    {
-      "title": "(500) Days of Summer",
-      "year": "2009",
-      "rating": 4.5,
-      "poster": "https://a.ltrbxd.com/resized/film-poster/3/9/3/5/0/39350--500-days-of-summer-0-600-0-900-crop.jpg?v=05995ae0b3",
-      "url": "https://letterboxd.com/film/500-days-of-summer/"
     }
   ]
 }
