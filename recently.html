@@ -11,88 +11,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..500&display=swap" rel="stylesheet">
 
+  <link rel="stylesheet" href="site.css">
   <style>
-    :root {
-      --paper:  #FBFAF6;
-      --ink:    #20211F;
-      --muted:  #6F6C66;
-      --rule:   #E5E1D8;
-      --accent: #3E5A6E;
-
-      --measure: 34rem;
-      --pad: clamp(1.5rem, 5vw, 3rem);
-    }
-
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: "Newsreader", Georgia, "Times New Roman", serif;
-      font-optical-sizing: auto;
-      font-weight: 400;
-      line-height: 1.6;
-      font-size: 1.125rem;
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-    }
-
-    .page {
-      min-height: 100vh;
-      min-height: 100svh;
-      display: flex;
-      flex-direction: column;
-      max-width: calc(54rem + var(--pad) * 2);
-      margin: 0 auto;
-      padding: clamp(2rem, 6vh, 4rem) var(--pad) 2.5rem;
-    }
-
-    /* top nav — top right */
-    .nav {
-      display: flex;
-      justify-content: flex-end;
-      gap: 2.2rem;
-      margin: 0 0 3rem;
-      font-size: 1.05rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-    .nav a {
-      color: var(--ink);
-      text-decoration: none;
-      padding-bottom: 3px;
-      border-bottom: 1px solid transparent;
-      transition: color 0.2s ease, border-color 0.2s ease;
-    }
-    .nav a:hover { color: var(--accent); }
-    .nav a[aria-current="page"] {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-    .nav a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-      border-radius: 1px;
-    }
-
-    h1 {
-      font-size: clamp(2.2rem, 6vw, 3rem);
-      font-weight: 300;
-      letter-spacing: -0.015em;
-      line-height: 1.05;
-      margin: 0 0 0.8rem;
-    }
-
-    .lede {
-      color: var(--muted);
-      font-weight: 300;
-      font-size: 1.2rem;
-      margin: 0 0 2.6rem;
-      max-width: 32rem;
-    }
-
     /* "currently into" list */
     .now { margin: 0; }
     .now-item {
@@ -157,28 +77,6 @@
       .song-when { display: block; min-width: 0; margin-bottom: 0.1rem; }
     }
 
-    footer {
-      margin-top: auto;
-      padding-top: 4rem;
-      font-size: 0.82rem;
-      letter-spacing: 0.04em;
-      color: var(--muted);
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(0.6rem);
-      animation: rise 0.7s cubic-bezier(0.2, 0.65, 0.3, 1) forwards;
-    }
-    .reveal:nth-child(1) { animation-delay: 0.05s; }
-    .reveal:nth-child(2) { animation-delay: 0.16s; }
-    .reveal:nth-child(3) { animation-delay: 0.27s; }
-
-    @keyframes rise { to { opacity: 1; transform: none; } }
-
-    @media (prefers-reduced-motion: reduce) {
-      .reveal { animation: none; opacity: 1; transform: none; }
-    }
   </style>
   <link rel="stylesheet" href="theme.css">
   <script src="theme.js"></script>
@@ -186,21 +84,24 @@
 <body>
   <main class="page">
 
-    <nav class="nav reveal">
-      <a href="index.html">Home</a>
-      <a href="writing.html">Writing</a>
-      <a href="recently.html" aria-current="page">Recently</a>
-    </nav>
+    <header class="site-header reveal">
+      <a class="wordmark" href="index.html">Elliot Gross</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="writing.html">Writing</a>
+        <a href="recently.html" aria-current="page">Recently</a>
+      </nav>
+    </header>
 
-    <h1 class="reveal">Recently</h1>
+    <h1 class="reveal d1">Recently</h1>
 
-    <p class="lede reveal">A little of what I&rsquo;m into lately &mdash; pulled in automatically.</p>
+    <p class="lede reveal d1">A little of what I&rsquo;m into lately &mdash; pulled in automatically.</p>
 
-    <section class="now reveal" id="now" aria-live="polite">
+    <section class="now reveal d2" id="now" aria-live="polite">
       <p class="now-msg">Loading&hellip;</p>
     </section>
 
-    <footer>
+    <footer class="site-footer">
       &copy; <span id="year"></span> Elliot Gross
     </footer>
 
