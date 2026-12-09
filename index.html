@@ -3,124 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <title>Elliot Gross</title>
-  <meta name="description" content="Elliot Gross — campaigns, writing, AI safety, and philosophy in NYC.">
-
+  <meta name="description" content="Elliot Gross">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..500&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="site.css">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..500&display=swap" rel="stylesheet">
   <style>
-    .intro {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: clamp(1.8rem, 5vw, 3.5rem);
-      align-items: end;
+    :root { --paper:#FAF9F5; --ink:#1D1E1C; --muted:#6B6861; --rule:#E6E2D9; --accent:#3E5A6E; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100svh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 2rem; padding: 2rem 1.5rem;
+      background: var(--paper); color: var(--ink);
+      font-family: "Newsreader", Georgia, serif; font-size: 1.125rem; line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
     }
-    .name { font-size: clamp(3rem, 9vw, 5rem); margin: 0; }
-    .name em { font-style: italic; }
-    .tagline {
-      font-size: clamp(1.2rem, 3.2vw, 1.45rem);
-      font-weight: 300;
-      color: var(--muted);
-      line-height: 1.4;
-      margin: 1.3rem 0 0;
-      max-width: 24rem;
-    }
-    .portrait {
-      display: block;
-      width: clamp(150px, 24vw, 230px);
-      height: auto;
-      aspect-ratio: 3 / 4;
-      object-fit: cover;
-      border-radius: 3px;
-    }
-
-    .section { margin-top: clamp(3.5rem, 9vh, 5.5rem); }
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      border-bottom: 1px solid var(--rule);
-      padding-bottom: .7rem;
-    }
-    .section-head .eyebrow { margin: 0; }
-    .more { font-size: .95rem; color: var(--muted); text-decoration: none; }
-    .more:hover { color: var(--accent); }
-
-    .list { list-style: none; margin: 0; padding: 0; }
-    .list li { border-bottom: 1px solid var(--rule); }
-    .list a {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 1.5rem;
-      padding: 1.05rem 0;
-      text-decoration: none;
-    }
-    .list .t { font-size: 1.2rem; transition: color .2s ease, transform .2s ease; }
-    .list a:hover .t { color: var(--accent); transform: translateX(3px); }
-    .list .d { flex-shrink: 0; font-size: .92rem; font-style: italic; color: var(--muted); font-variant-numeric: tabular-nums; }
-
-    .contact { display: flex; flex-wrap: wrap; gap: .4rem 1.8rem; margin: 1.1rem 0 0; padding: 0; list-style: none; }
-    .contact a { text-decoration: none; border-bottom: 1px solid var(--rule); transition: color .2s ease, border-color .2s ease; }
-    .contact a:hover { color: var(--accent); border-bottom-color: var(--accent); }
-
-    @media (max-width: 560px) {
-      .intro { grid-template-columns: 1fr; align-items: start; }
-      .intro .portrait { order: -1; width: 150px; }
+    .portrait { width: clamp(170px, 40vw, 240px); height: auto; aspect-ratio: 3/4; object-fit: cover; border-radius: 3px; display: block; }
+    h1 { margin: 0; font-size: clamp(2rem, 7vw, 2.8rem); font-weight: 300; letter-spacing: -0.02em; line-height: 1.1; text-align: center; }
+    ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.8rem; }
+    a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); transition: color .2s, border-color .2s; }
+    a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper:#1A1916; --ink:#E9E6DD; --muted:#9C978B; --rule:#34322C; --accent:#8FB2CA; }
     }
   </style>
-  <link rel="stylesheet" href="theme.css">
-  <script src="theme.js"></script>
 </head>
 <body>
-  <main class="page">
-
-    <header class="site-header reveal">
-      <span></span>
-      <nav class="nav" aria-label="Main">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="writing.html">Writing</a>
-        <a href="recently.html">Recently</a>
-      </nav>
-    </header>
-
-    <section class="intro">
-      <div>
-        <h1 class="name reveal d1">Elliot Gross</h1>
-        <p class="tagline reveal d2">Campaigns, writing, AI safety, and philosophy in New York City.</p>
-      </div>
-      <img class="portrait reveal d1" src="portrait.jpg" alt="Elliot Gross standing on a rocky coastline" width="768" height="1024">
-    </section>
-
-    <section class="section reveal d3">
-      <div class="section-head">
-        <h2 class="eyebrow">Recent writing</h2>
-        <a class="more" href="writing.html">All writing &rarr;</a>
-      </div>
-      <ul class="list">
-        <li><a href="bureaucrat-and-hedonist.html"><span class="t">The Bureaucrat and the Hedonist</span><span class="d">May 2026</span></a></li>
-        <li><a href="punch.html"><span class="t">Punch</span><span class="d">Feb 2026</span></a></li>
-        <li><a href="a-two-fold-approach-to-folds.html"><span class="t">A Two-Fold Approach to Folds</span><span class="d">Dec 2025</span></a></li>
-      </ul>
-    </section>
-
-    <section class="section reveal d4">
-      <h2 class="eyebrow">Elsewhere</h2>
-      <ul class="contact">
-        <li><a href="mailto:eng2123@columbia.edu">Email</a></li>
-        <li><a href="https://www.linkedin.com/in/elliot-gross/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://github.com/ewot325" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://www.instagram.com/elliot.gross/" target="_blank" rel="noopener">Instagram</a></li>
-      </ul>
-    </section>
-
-    <footer class="site-footer">&copy; <span id="year"></span> Elliot Gross</footer>
-
-  </main>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <img class="portrait" src="portrait.jpg" alt="Elliot Gross standing on a rocky coastline" width="768" height="1024">
+  <h1>Elliot Gross</h1>
+  <ul>
+    <li><a href="mailto:eng2123@columbia.edu">Email</a></li>
+    <li><a href="https://www.linkedin.com/in/elliot-gross/" target="_blank" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://github.com/ewot325" target="_blank" rel="noopener">GitHub</a></li>
+    <li><a href="https://www.instagram.com/elliot.gross/" target="_blank" rel="noopener">Instagram</a></li>
+  </ul>
 </body>
 </html>
