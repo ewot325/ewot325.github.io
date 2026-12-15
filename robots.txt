@@ -1,0 +1,10 @@
+# Block the Internet Archive (Wayback Machine) crawlers
+User-agent: ia_archiver
+Disallow: /
+
+User-agent: archive.org_bot
+Disallow: /
+
+# Everyone else (including Google) may crawl
+User-agent: *
+Disallow:
